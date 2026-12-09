@@ -371,10 +371,7 @@ xi.assault.afterInstanceRegistration = function(player, content)
 
     local areaData = xi.assault.areaData[content.assaultArea]
     if areaData and areaData.firefly then
-        -- Only add firefly if there's no entry event that will give it to prevent double items in inv.
-        if not content.entranceParams or not content.entranceParams.entryEvent then
-            player:addTempItem(areaData.firefly)
-        end
+        player:addTempItem(areaData.firefly)
     end
 end
 
